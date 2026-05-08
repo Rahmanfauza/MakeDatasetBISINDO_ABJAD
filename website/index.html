@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cozy Corner Cafe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-stone-100 text-stone-800">
+
+    <!-- Header & Navbar -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-stone-800">Cozy Corner</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-stone-600 hover:text-amber-700 transition">Home</a>
+                <a href="#menu" class="text-stone-600 hover:text-amber-700 transition">Menu</a>
+                <a href="#about" class="text-stone-600 hover:text-amber-700 transition">About</a>
+                <a href="#contact" class="text-stone-600 hover:text-amber-700 transition">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#home" class="block py-2 text-stone-600 hover:text-amber-700">Home</a>
+            <a href="#menu" class="block py-2 text-stone-600 hover:text-amber-700">Menu</a>
+            <a href="#about" class="block py-2 text-stone-600 hover:text-amber-700">About</a>
+            <a href="#contact" class="block py-2 text-stone-600 hover:text-amber-700">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-[600px] bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&w=2070&auto=format&fit=crop');">
+        <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+            <div class="text-center text-white">
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-4">Welcome to The Cozy Corner</h1>
+                <p class="text-xl md:text-2xl mb-8">Your perfect getaway for coffee and comfort.</p>
+                <a href="#menu" class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 px-8 rounded-full transition duration-300">Explore Our Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Our Menu</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Menu Item 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1511920183353-30c541058479?q=80&w=1887&auto=format&fit=crop" alt="Espresso" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Classic Espresso</h3>
+                        <p class="text-stone-600 mb-4">Rich and aromatic, a true classic to kickstart your day.</p>
+                        <span class="text-xl font-bold text-amber-700">$3.50</span>
+                    </div>
+                </div>
+                <!-- Menu Item 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1572442388855-4273a7f096da?q=80&w=1887&auto=format&fit=crop" alt="Latte" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Creamy Latte</h3>
+                        <p class="text-stone-600 mb-4">Smooth espresso with steamed milk, topped with a light foam.</p>
+                        <span class="text-xl font-bold text-amber-700">$4.50</span>
+                    </div>
+                </div>
+                <!-- Menu Item 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1557242814-a34a8b8a5f56?q=80&w=1887&auto=format&fit=crop" alt="Croissant" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Buttery Croissant</h3>
+                        <p class="text-stone-600 mb-4">Flaky, buttery, and freshly baked. The perfect pair for your coffee.</p>
+                        <span class="text-xl font-bold text-amber-700">$2.75</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-white py-20">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=2070&auto=format&fit=crop" alt="Cafe Interior" class="rounded-lg shadow-lg">
+            </div>
+            <div class="md:w-1/2 md:pl-12 mt-8 md:mt-0">
+                <h2 class="text-4xl font-bold mb-6">Our Story</h2>
+                <p class="text-stone-600 leading-relaxed mb-4">
+                    The Cozy Corner was born from a passion for great coffee and a love for community. We believe that a coffee shop should be more than just a place to get a drink; it should be a comfortable space where people can connect, relax, and feel at home.
+                </p>
+                <p class="text-stone-600 leading-relaxed">
+                    We source our beans from the finest local roasters and our pastries are baked fresh daily. Come in, grab a seat, and enjoy the warm atmosphere.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6">Get In Touch</h2>
+            <p class="text-stone-600 mb-8">We'd love to hear from you. Visit us or drop us a line.</p>
+            <div class="text-lg">
+                <p class="mb-2"><i class="fas fa-map-marker-alt mr-2"></i>123 Coffee Lane, Jakarta, Indonesia</p>
+                <p class="mb-2"><i class="fas fa-phone-alt mr-2"></i>(123) 456-7890</p>
+                <p><i class="fas fa-envelope mr-2"></i>hello@cozycorner.com</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 The Cozy Corner Cafe. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
